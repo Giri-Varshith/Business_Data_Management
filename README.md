@@ -1,5 +1,7 @@
 # Luxury BigQuery → ML Pipeline (Docker)
 
+Coursework from the Business Data Management module at EDHEC, February 2026: a luxury-watch pricing pipeline from BigQuery to Power BI.
+
 This repository shows an end‑to‑end **Dockerized** pipeline that:
 
 1. **Authenticates with BigQuery** using a **Service Account JSON key mounted into the container**.
@@ -18,8 +20,8 @@ Follow these steps to set up and run the environment locally.
 
 ### 1) Clone the repository
 ```bash
-git clone <repo-url>
-cd <project-folder>
+git clone https://github.com/Giri-Varshith/Business_Data_Management.git
+cd Business_Data_Management
 ```
 ### 2) Configure environment variables
 Copy the example configuration file:
@@ -104,7 +106,8 @@ After running the pipeline, connect Power BI to these endpoints:
 ├── docker-compose.yml
 ├── Dockerfile
 ├── requirements.txt
-├── .env                 # Local environment variables
+├── .env.example         # Template for .env (copy it, then fill in)
+├── .env                 # Local environment variables (gitignored)
 ├── secrets/             # bq-sa.json (gitignored)
 ├── models/              # Saved model files
 └── src/

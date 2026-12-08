@@ -1,0 +1,15 @@
+# Local settings and credentials: never commit these
+.env
+secrets/
+*.json.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebooks and editors
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
